@@ -1,0 +1,22 @@
+{
+  "results": [],
+  "errors": [],
+  "paths": {
+    "scanned": [
+      "C:\\Users\\DEEPAK KV\\Desktop\\University\\Year 2\\Project 1\\ASR 1\\test_project\\config\\db.js",
+      "C:\\Users\\DEEPAK KV\\Desktop\\University\\Year 2\\Project 1\\ASR 1\\test_project\\config\\server.js",
+      "C:\\Users\\DEEPAK KV\\Desktop\\University\\Year 2\\Project 1\\ASR 1\\test_project\\config\\vulns.js",
+      "C:\\Users\\DEEPAK KV\\Desktop\\University\\Year 2\\Project 1\\ASR 1\\test_project\\core\\authHandler.js",
+      "C:\\Users\\DEEPAK KV\\Desktop\\University\\Year 2\\Project 1\\ASR 1\\test_project\\core\\passport.js",
+      "C:\\Users\\DEEPAK KV\\Desktop\\University\\Year 2\\Project 1\\ASR 1\\test_project\\models\\index.js",
+      "C:\\Users\\DEEPAK KV\\Desktop\\University\\Year 2\\Project 1\\ASR 1\\test_project\\models\\product.js",
+      "C:\\Users\\DEEPAK KV\\Desktop\\University\\Year 2\\Project 1\\ASR 1\\test_project\\models\\user.js",
+      "C:\\Users\\DEEPAK KV\\Desktop\\University\\Year 2\\Project 1\\ASR 1\\test_project\\public\\assets\\jquery-3.2.1.min.js",
+      "C:\\Users\\DEEPAK KV\\Desktop\\University\\Year 2\\Project 1\\ASR 1\\test_project\\public\\assets\\showdown.min.js",
+      "C:\\Users\\DEEPAK KV\\Desktop\\University\\Year 2\\Project 1\\ASR 1\\test_project\\routes\\app.js",
+      "C:\\Users\\DEEPAK KV\\Desktop\\University\\Year 2\\Project 1\\ASR 1\\test_project\\routes\\main.js",
+      "C:\\Users\\DEEPAK KV\\Desktop\\University\\Year 2\\Project 1\\ASR 1\\test_project\\routes\\vulnerable_code.js"
+    ]
+  },
+  "version": "1.45.0"
+}

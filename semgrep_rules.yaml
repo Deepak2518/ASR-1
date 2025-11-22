@@ -1,0 +1,48 @@
+rules:
+  - id: eval-detected
+    pattern: eval($X)
+    message: Dangerous eval() usage
+    severity: ERROR
+    languages: [javascript]
+    
+  - id: sql-injection
+    pattern: $DB.query("..." + ...)
+    message: SQL injection risk
+    severity: ERROR
+    languages: [javascript]
+    
+  - id: exec-injection
+    pattern: exec(... + ...)
+    message: Command injection
+    severity: ERROR
+    languages: [javascript]
+    
+  - id: hardcoded-secret
+    pattern: const $NAME = "sk_live_..."
+    message: Hardcoded secret
+    severity: WARNING
+    languages: [javascript]
+    
+  - id: path-traversal
+    pattern: res.sendFile(... + ...)
+    message: Path traversal
+    severity: WARNING
+    languages: [javascript]
+    
+  - id: weak-md5
+    pattern: crypto.createHash("md5")
+    message: Weak crypto MD5
+    severity: WARNING
+    languages: [javascript]
+    
+  - id: open-redirect
+    pattern: res.redirect(req.query.$X)
+    message: Open redirect
+    severity: WARNING
+    languages: [javascript]
+    
+  - id: xss-concat
+    pattern: res.send("..." + ...)
+    message: XSS risk
+    severity: WARNING
+    languages: [javascript]

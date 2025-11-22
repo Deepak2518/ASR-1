@@ -1,0 +1,58 @@
+======================================================================
+ASR 2.0 - AUTOMATED SECURITY REMEDIATION REPORT
+======================================================================
+
+Report Generated: 2025-11-22 19:31:27
+
+======================================================================
+
+OVERALL SUMMARY
+======================================================================
+Total Vulnerabilities (Initial):  57
+Total Vulnerabilities (Final):    13
+Total Fixed:                       44
+Overall Reduction:                 77.19%
+
+======================================================================
+PHASE-BY-PHASE BREAKDOWN
+======================================================================
+
+1. Cycle 1
+small_scale
+   Before:   50 | After:   32 | Reduced:  18 ( 36.0%)
+
+2. Cycle 2
+medium_scale
+   Before:   32 | After:   25 | Reduced:   7 ( 21.9%)
+
+3. Cycle 3
+large_scale
+   Before:   25 | After:   12 | Reduced:  13 ( 52.0%)
+
+4. Cycle 4
+small_scale
+   Before:   15 | After:   13 | Reduced:   2 ( 13.3%)
+
+5. Cycle 5
+medium_scale
+   Before:   13 | After:   13 | Reduced:   0 (  0.0%)
+
+6. Cycle 6
+large_scale
+   Before:   13 | After:   13 | Reduced:   0 (  0.0%)
+
+7. Cycle 7
+small_scale
+   Before:   17 | After:   17 | Reduced:   0 (  0.0%)
+
+8. Cycle 8
+medium_scale
+   Before:   17 | After:   13 | Reduced:   4 ( 23.5%)
+
+9. Cycle 9
+large_scale
+   Before:   13 | After:   13 | Reduced:   0 (  0.0%)
+
+======================================================================
+END OF REPORT
+======================================================================

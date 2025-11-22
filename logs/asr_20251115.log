@@ -1,0 +1,3 @@
+2025-11-15 07:07:23,049 - ASR - INFO - Starting ASR LangGraph workflow
+2025-11-15 07:07:23,049 - ASR - INFO - ASR initialized via LangGraph
+2025-11-15 07:11:24,257 - ASR - INFO - ASR complete via LangGraph. Total reduction: 77.19%

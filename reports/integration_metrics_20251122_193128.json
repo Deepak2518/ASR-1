@@ -1,0 +1,783 @@
+{
+  "agent_interactions": [
+    {
+      "timestamp": "2025-11-22T19:30:33.194479",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "dependency_scan",
+      "data_size": 50,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:33.197127",
+      "from": "Analyzer",
+      "to": "Fixer",
+      "data_type": "prioritized_vulnerabilities",
+      "data_size": 30,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:37.345536",
+      "from": "Fixer",
+      "to": "Scanner",
+      "data_type": "dependency_fixes_applied",
+      "data_size": 30,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:38.116141",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "dependency_scan",
+      "data_size": 32,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:38.119952",
+      "from": "Analyzer",
+      "to": "Fixer",
+      "data_type": "prioritized_vulnerabilities",
+      "data_size": 26,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:42.458801",
+      "from": "Fixer",
+      "to": "Scanner",
+      "data_type": "dependency_fixes_applied",
+      "data_size": 26,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:43.416372",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "dependency_scan",
+      "data_size": 25,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:43.421557",
+      "from": "Analyzer",
+      "to": "Fixer",
+      "data_type": "prioritized_vulnerabilities",
+      "data_size": 25,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:46.893471",
+      "from": "Fixer",
+      "to": "Scanner",
+      "data_type": "dependency_fixes_applied",
+      "data_size": 25,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:47.562205",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "dependency_scan",
+      "data_size": 12,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:48.356643",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "dependency_scan",
+      "data_size": 12,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:49.438421",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "secret_scan",
+      "data_size": 3,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:49.441428",
+      "from": "Analyzer",
+      "to": "Fixer",
+      "data_type": "prioritized_vulnerabilities",
+      "data_size": 9,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:49.446166",
+      "from": "Fixer",
+      "to": "Scanner",
+      "data_type": "dependency_fixes_applied",
+      "data_size": 6,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:49.448850",
+      "from": "Fixer",
+      "to": "Scanner",
+      "data_type": "secret_fixes_applied",
+      "data_size": 3,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:50.338423",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "dependency_scan",
+      "data_size": 12,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:51.243429",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "secret_scan",
+      "data_size": 1,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:51.246343",
+      "from": "Analyzer",
+      "to": "Fixer",
+      "data_type": "prioritized_vulnerabilities",
+      "data_size": 9,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:51.252976",
+      "from": "Fixer",
+      "to": "Scanner",
+      "data_type": "dependency_fixes_applied",
+      "data_size": 8,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:51.253979",
+      "from": "Fixer",
+      "to": "Scanner",
+      "data_type": "secret_fixes_applied",
+      "data_size": 1,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:51.855615",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "dependency_scan",
+      "data_size": 12,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:52.621418",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "secret_scan",
+      "data_size": 1,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:52.629197",
+      "from": "Analyzer",
+      "to": "Fixer",
+      "data_type": "prioritized_vulnerabilities",
+      "data_size": 13,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:52.638115",
+      "from": "Fixer",
+      "to": "Scanner",
+      "data_type": "dependency_fixes_applied",
+      "data_size": 12,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:52.639159",
+      "from": "Fixer",
+      "to": "Scanner",
+      "data_type": "secret_fixes_applied",
+      "data_size": 1,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:53.409539",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "dependency_scan",
+      "data_size": 12,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:54.106341",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "secret_scan",
+      "data_size": 1,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:54.718166",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "dependency_scan",
+      "data_size": 12,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:55.413348",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "secret_scan",
+      "data_size": 1,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:55.449562",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "code_scan",
+      "data_size": 4,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:55.454031",
+      "from": "Analyzer",
+      "to": "Fixer",
+      "data_type": "prioritized_vulnerabilities",
+      "data_size": 7,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:55.461226",
+      "from": "Fixer",
+      "to": "Scanner",
+      "data_type": "dependency_fixes_applied",
+      "data_size": 6,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:55.462238",
+      "from": "Fixer",
+      "to": "Scanner",
+      "data_type": "secret_fixes_applied",
+      "data_size": 1,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:56.446626",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "dependency_scan",
+      "data_size": 12,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:57.471682",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "secret_scan",
+      "data_size": 1,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:57.509466",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "code_scan",
+      "data_size": 4,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:57.513025",
+      "from": "Analyzer",
+      "to": "Fixer",
+      "data_type": "prioritized_vulnerabilities",
+      "data_size": 13,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:57.518293",
+      "from": "Fixer",
+      "to": "Scanner",
+      "data_type": "dependency_fixes_applied",
+      "data_size": 8,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:30:57.518293",
+      "from": "Fixer",
+      "to": "Scanner",
+      "data_type": "secret_fixes_applied",
+      "data_size": 1,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:31:22.349213",
+      "from": "Fixer",
+      "to": "Scanner",
+      "data_type": "code_fixes_applied",
+      "data_size": 4,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:31:22.952487",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "dependency_scan",
+      "data_size": 12,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:31:23.745727",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "secret_scan",
+      "data_size": 1,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:31:23.796614",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "code_scan",
+      "data_size": 0,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:31:23.802055",
+      "from": "Analyzer",
+      "to": "Fixer",
+      "data_type": "prioritized_vulnerabilities",
+      "data_size": 13,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:31:23.810972",
+      "from": "Fixer",
+      "to": "Scanner",
+      "data_type": "dependency_fixes_applied",
+      "data_size": 12,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:31:23.811976",
+      "from": "Fixer",
+      "to": "Scanner",
+      "data_type": "secret_fixes_applied",
+      "data_size": 1,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:31:24.744747",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "dependency_scan",
+      "data_size": 12,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:31:25.446418",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "secret_scan",
+      "data_size": 1,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:31:25.467812",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "data_type": "code_scan",
+      "data_size": 0,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:31:25.469819",
+      "from": "Scanner",
+      "to": "Reporter",
+      "data_type": "scan_results",
+      "data_size": 0,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:31:25.469819",
+      "from": "Analyzer",
+      "to": "Reporter",
+      "data_type": "analysis_results",
+      "data_size": 57,
+      "success": true
+    },
+    {
+      "timestamp": "2025-11-22T19:31:25.469819",
+      "from": "Fixer",
+      "to": "Reporter",
+      "data_type": "fix_results",
+      "data_size": 44,
+      "success": true
+    }
+  ],
+  "data_handoffs": [
+    {
+      "timestamp": "2025-11-22T19:30:33.194479",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "dependency_vulnerabilities",
+      "quality_score": 1.0
+    },
+    {
+      "timestamp": "2025-11-22T19:30:33.197127",
+      "from": "Analyzer",
+      "to": "Fixer",
+      "type": "ranked_vulnerabilities",
+      "quality_score": 0.9
+    },
+    {
+      "timestamp": "2025-11-22T19:30:38.116141",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "dependency_vulnerabilities",
+      "quality_score": 1.0
+    },
+    {
+      "timestamp": "2025-11-22T19:30:38.119952",
+      "from": "Analyzer",
+      "to": "Fixer",
+      "type": "ranked_vulnerabilities",
+      "quality_score": 0.9
+    },
+    {
+      "timestamp": "2025-11-22T19:30:43.416372",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "dependency_vulnerabilities",
+      "quality_score": 1.0
+    },
+    {
+      "timestamp": "2025-11-22T19:30:43.421557",
+      "from": "Analyzer",
+      "to": "Fixer",
+      "type": "ranked_vulnerabilities",
+      "quality_score": 0.9
+    },
+    {
+      "timestamp": "2025-11-22T19:30:47.562205",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "dependency_vulnerabilities",
+      "quality_score": 1.0
+    },
+    {
+      "timestamp": "2025-11-22T19:30:48.356643",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "dependency_vulnerabilities",
+      "quality_score": 1.0
+    },
+    {
+      "timestamp": "2025-11-22T19:30:49.438421",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "secret_vulnerabilities",
+      "quality_score": 1.0
+    },
+    {
+      "timestamp": "2025-11-22T19:30:49.441428",
+      "from": "Analyzer",
+      "to": "Fixer",
+      "type": "ranked_vulnerabilities",
+      "quality_score": 0.9
+    },
+    {
+      "timestamp": "2025-11-22T19:30:50.338423",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "dependency_vulnerabilities",
+      "quality_score": 1.0
+    },
+    {
+      "timestamp": "2025-11-22T19:30:51.243429",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "secret_vulnerabilities",
+      "quality_score": 1.0
+    },
+    {
+      "timestamp": "2025-11-22T19:30:51.246343",
+      "from": "Analyzer",
+      "to": "Fixer",
+      "type": "ranked_vulnerabilities",
+      "quality_score": 0.9
+    },
+    {
+      "timestamp": "2025-11-22T19:30:51.855615",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "dependency_vulnerabilities",
+      "quality_score": 1.0
+    },
+    {
+      "timestamp": "2025-11-22T19:30:52.621418",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "secret_vulnerabilities",
+      "quality_score": 1.0
+    },
+    {
+      "timestamp": "2025-11-22T19:30:52.629197",
+      "from": "Analyzer",
+      "to": "Fixer",
+      "type": "ranked_vulnerabilities",
+      "quality_score": 0.9
+    },
+    {
+      "timestamp": "2025-11-22T19:30:53.409539",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "dependency_vulnerabilities",
+      "quality_score": 1.0
+    },
+    {
+      "timestamp": "2025-11-22T19:30:54.106341",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "secret_vulnerabilities",
+      "quality_score": 1.0
+    },
+    {
+      "timestamp": "2025-11-22T19:30:54.718166",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "dependency_vulnerabilities",
+      "quality_score": 1.0
+    },
+    {
+      "timestamp": "2025-11-22T19:30:55.413348",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "secret_vulnerabilities",
+      "quality_score": 1.0
+    },
+    {
+      "timestamp": "2025-11-22T19:30:55.449562",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "code_vulnerabilities",
+      "quality_score": 1.0
+    },
+    {
+      "timestamp": "2025-11-22T19:30:55.454031",
+      "from": "Analyzer",
+      "to": "Fixer",
+      "type": "ranked_vulnerabilities",
+      "quality_score": 0.9
+    },
+    {
+      "timestamp": "2025-11-22T19:30:56.446626",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "dependency_vulnerabilities",
+      "quality_score": 1.0
+    },
+    {
+      "timestamp": "2025-11-22T19:30:57.471682",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "secret_vulnerabilities",
+      "quality_score": 1.0
+    },
+    {
+      "timestamp": "2025-11-22T19:30:57.509466",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "code_vulnerabilities",
+      "quality_score": 1.0
+    },
+    {
+      "timestamp": "2025-11-22T19:30:57.513025",
+      "from": "Analyzer",
+      "to": "Fixer",
+      "type": "ranked_vulnerabilities",
+      "quality_score": 0.9
+    },
+    {
+      "timestamp": "2025-11-22T19:31:22.952487",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "dependency_vulnerabilities",
+      "quality_score": 1.0
+    },
+    {
+      "timestamp": "2025-11-22T19:31:23.745727",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "secret_vulnerabilities",
+      "quality_score": 1.0
+    },
+    {
+      "timestamp": "2025-11-22T19:31:23.796614",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "code_vulnerabilities",
+      "quality_score": 0.5
+    },
+    {
+      "timestamp": "2025-11-22T19:31:23.802055",
+      "from": "Analyzer",
+      "to": "Fixer",
+      "type": "ranked_vulnerabilities",
+      "quality_score": 0.9
+    },
+    {
+      "timestamp": "2025-11-22T19:31:24.744747",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "dependency_vulnerabilities",
+      "quality_score": 1.0
+    },
+    {
+      "timestamp": "2025-11-22T19:31:25.446418",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "secret_vulnerabilities",
+      "quality_score": 1.0
+    },
+    {
+      "timestamp": "2025-11-22T19:31:25.467812",
+      "from": "Scanner",
+      "to": "Analyzer",
+      "type": "code_vulnerabilities",
+      "quality_score": 0.5
+    }
+  ],
+  "decision_dependencies": [
+    {
+      "timestamp": "2025-11-22T19:30:33.197127",
+      "dependent": "Fixer",
+      "depends_on": "Analyzer",
+      "decision_type": "vulnerability_prioritization"
+    },
+    {
+      "timestamp": "2025-11-22T19:30:37.345536",
+      "dependent": "Scanner",
+      "depends_on": "Fixer",
+      "decision_type": "rescan_after_fix"
+    },
+    {
+      "timestamp": "2025-11-22T19:30:38.119952",
+      "dependent": "Fixer",
+      "depends_on": "Analyzer",
+      "decision_type": "vulnerability_prioritization"
+    },
+    {
+      "timestamp": "2025-11-22T19:30:42.458801",
+      "dependent": "Scanner",
+      "depends_on": "Fixer",
+      "decision_type": "rescan_after_fix"
+    },
+    {
+      "timestamp": "2025-11-22T19:30:43.421557",
+      "dependent": "Fixer",
+      "depends_on": "Analyzer",
+      "decision_type": "vulnerability_prioritization"
+    },
+    {
+      "timestamp": "2025-11-22T19:30:46.893471",
+      "dependent": "Scanner",
+      "depends_on": "Fixer",
+      "decision_type": "rescan_after_fix"
+    },
+    {
+      "timestamp": "2025-11-22T19:30:49.441428",
+      "dependent": "Fixer",
+      "depends_on": "Analyzer",
+      "decision_type": "vulnerability_prioritization"
+    },
+    {
+      "timestamp": "2025-11-22T19:30:49.448850",
+      "dependent": "Scanner",
+      "depends_on": "Fixer",
+      "decision_type": "rescan_after_fix"
+    },
+    {
+      "timestamp": "2025-11-22T19:30:51.246343",
+      "dependent": "Fixer",
+      "depends_on": "Analyzer",
+      "decision_type": "vulnerability_prioritization"
+    },
+    {
+      "timestamp": "2025-11-22T19:30:51.253979",
+      "dependent": "Scanner",
+      "depends_on": "Fixer",
+      "decision_type": "rescan_after_fix"
+    },
+    {
+      "timestamp": "2025-11-22T19:30:52.629197",
+      "dependent": "Fixer",
+      "depends_on": "Analyzer",
+      "decision_type": "vulnerability_prioritization"
+    },
+    {
+      "timestamp": "2025-11-22T19:30:52.639159",
+      "dependent": "Scanner",
+      "depends_on": "Fixer",
+      "decision_type": "rescan_after_fix"
+    },
+    {
+      "timestamp": "2025-11-22T19:30:55.454031",
+      "dependent": "Fixer",
+      "depends_on": "Analyzer",
+      "decision_type": "vulnerability_prioritization"
+    },
+    {
+      "timestamp": "2025-11-22T19:30:55.462238",
+      "dependent": "Scanner",
+      "depends_on": "Fixer",
+      "decision_type": "rescan_after_fix"
+    },
+    {
+      "timestamp": "2025-11-22T19:30:57.513025",
+      "dependent": "Fixer",
+      "depends_on": "Analyzer",
+      "decision_type": "vulnerability_prioritization"
+    },
+    {
+      "timestamp": "2025-11-22T19:31:22.349213",
+      "dependent": "Scanner",
+      "depends_on": "Fixer",
+      "decision_type": "rescan_after_fix"
+    },
+    {
+      "timestamp": "2025-11-22T19:31:23.802055",
+      "dependent": "Fixer",
+      "depends_on": "Analyzer",
+      "decision_type": "vulnerability_prioritization"
+    },
+    {
+      "timestamp": "2025-11-22T19:31:23.811976",
+      "dependent": "Scanner",
+      "depends_on": "Fixer",
+      "decision_type": "rescan_after_fix"
+    },
+    {
+      "timestamp": "2025-11-22T19:31:25.469819",
+      "dependent": "Reporter",
+      "depends_on": "Scanner",
+      "decision_type": "vulnerability_counts"
+    },
+    {
+      "timestamp": "2025-11-22T19:31:25.469819",
+      "dependent": "Reporter",
+      "depends_on": "Analyzer",
+      "decision_type": "vulnerability_analysis"
+    },
+    {
+      "timestamp": "2025-11-22T19:31:25.469819",
+      "dependent": "Reporter",
+      "depends_on": "Fixer",
+      "decision_type": "remediation_results"
+    }
+  ],
+  "error_propagation": [],
+  "workflow_efficiency": {}
+}

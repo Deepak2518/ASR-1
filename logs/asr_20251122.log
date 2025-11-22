@@ -1,0 +1,60 @@
+2025-11-22 08:38:53,940 - ASR - INFO - Starting ASR LangGraph workflow
+2025-11-22 08:38:53,945 - ASR - INFO - ASR initialized via LangGraph
+2025-11-22 08:39:35,635 - ASR - INFO - ASR complete via LangGraph. Total reduction: 75.47%
+2025-11-22 08:56:35,699 - ASR - INFO - Starting ASR LangGraph workflow
+2025-11-22 08:56:35,699 - ASR - INFO - ASR initialized via LangGraph
+2025-11-22 08:57:02,360 - ASR - INFO - ASR complete via LangGraph. Total reduction: 74.51%
+2025-11-22 09:04:36,141 - ASR - INFO - Starting ASR LangGraph workflow
+2025-11-22 09:04:36,144 - ASR - INFO - ASR initialized via LangGraph
+2025-11-22 09:05:03,832 - ASR - INFO - ASR complete via LangGraph. Total reduction: 75.47%
+2025-11-22 10:02:24,953 - ASR - INFO - Starting ASR LangGraph workflow
+2025-11-22 10:02:24,958 - ASR - INFO - ASR initialized via LangGraph
+2025-11-22 10:02:56,091 - ASR - INFO - ASR complete via LangGraph. Total reduction: 75.47%
+2025-11-22 10:25:33,284 - ASR - INFO - Starting ASR LangGraph workflow
+2025-11-22 10:25:33,286 - ASR - INFO - ASR initialized via LangGraph
+2025-11-22 10:26:02,800 - ASR - INFO - ASR complete via LangGraph. Total reduction: 75.47%
+2025-11-22 13:04:01,272 - ASR - INFO - Starting ASR LangGraph workflow
+2025-11-22 13:04:01,272 - ASR - INFO - ASR initialized via LangGraph
+2025-11-22 13:04:31,823 - ASR - INFO - ASR complete via LangGraph. Total reduction: 62.3%
+2025-11-22 13:21:26,374 - ASR - INFO - Starting ASR LangGraph workflow
+2025-11-22 13:21:26,377 - ASR - INFO - ASR initialized via LangGraph
+2025-11-22 13:21:57,570 - ASR - INFO - ASR complete via LangGraph. Total reduction: 66.67%
+2025-11-22 13:40:22,829 - ASR - INFO - Starting ASR LangGraph workflow
+2025-11-22 13:40:22,831 - ASR - INFO - ASR initialized via LangGraph
+2025-11-22 13:43:03,478 - ASR - INFO - ASR complete via LangGraph. Total reduction: 77.19%
+2025-11-22 14:14:00,602 - ASR - INFO - Starting ASR LangGraph workflow
+2025-11-22 14:14:00,607 - ASR - INFO - ASR initialized via LangGraph
+2025-11-22 14:16:35,867 - ASR - INFO - ASR complete via LangGraph. Total reduction: 77.19%
+2025-11-22 16:27:26,553 - ASR - INFO - Starting ASR LangGraph workflow
+2025-11-22 16:27:26,556 - ASR - INFO - ASR initialized via LangGraph
+2025-11-22 16:28:06,685 - ASR - INFO - ASR complete via LangGraph. Total reduction: 66.67%
+2025-11-22 16:43:01,570 - ASR - INFO - Starting ASR LangGraph workflow
+2025-11-22 16:43:01,575 - ASR - INFO - ASR initialized via LangGraph
+2025-11-22 16:43:29,639 - ASR - INFO - ASR complete via LangGraph. Total reduction: 66.67%
+2025-11-22 16:51:51,439 - ASR - INFO - Starting ASR LangGraph workflow
+2025-11-22 16:51:51,439 - ASR - INFO - ASR initialized via LangGraph
+2025-11-22 16:52:18,692 - ASR - INFO - ASR complete via LangGraph. Total reduction: 66.67%
+2025-11-22 17:11:28,738 - ASR - INFO - Starting ASR LangGraph workflow
+2025-11-22 17:11:28,739 - ASR - INFO - ASR initialized via LangGraph
+2025-11-22 17:11:57,053 - ASR - INFO - ASR complete via LangGraph. Total reduction: 66.67%
+2025-11-22 17:50:46,178 - ASR - INFO - Starting ASR LangGraph workflow
+2025-11-22 17:50:46,183 - ASR - INFO - ASR initialized via LangGraph
+2025-11-22 17:51:24,977 - ASR - INFO - ASR complete via LangGraph. Total reduction: 66.67%
+2025-11-22 18:13:05,978 - ASR - INFO - Starting ASR LangGraph workflow
+2025-11-22 18:13:05,983 - ASR - INFO - ASR initialized via LangGraph
+2025-11-22 18:14:17,730 - ASR - INFO - ASR complete via LangGraph. Total reduction: 66.67%
+2025-11-22 18:29:56,006 - ASR - INFO - Starting ASR LangGraph workflow
+2025-11-22 18:29:56,008 - ASR - INFO - ASR initialized via LangGraph
+2025-11-22 18:30:53,291 - ASR - INFO - ASR complete via LangGraph. Total reduction: 74.58%
+2025-11-22 18:43:28,817 - ASR - INFO - Starting ASR LangGraph workflow
+2025-11-22 18:43:28,817 - ASR - INFO - ASR initialized via LangGraph
+2025-11-22 18:46:16,808 - ASR - INFO - ASR complete via LangGraph. Total reduction: 77.19%
+2025-11-22 19:09:15,926 - ASR - INFO - Starting ASR LangGraph workflow
+2025-11-22 19:09:15,929 - ASR - INFO - ASR initialized via LangGraph
+2025-11-22 19:12:44,765 - ASR - INFO - ASR complete via LangGraph. Total reduction: 75.86%
+2025-11-22 19:23:21,139 - ASR - INFO - Starting ASR LangGraph workflow
+2025-11-22 19:23:21,139 - ASR - INFO - ASR initialized via LangGraph
+2025-11-22 19:26:41,763 - ASR - INFO - ASR complete via LangGraph. Total reduction: 77.19%
+2025-11-22 19:30:32,555 - ASR - INFO - Starting ASR LangGraph workflow
+2025-11-22 19:30:32,559 - ASR - INFO - ASR initialized via LangGraph
+2025-11-22 19:31:30,374 - ASR - INFO - ASR complete via LangGraph. Total reduction: 77.19%
